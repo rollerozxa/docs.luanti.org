@@ -35,7 +35,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       HUGO_VERSION: 0.168.0
-      DART_SASS_VERSION: 1.802.2
+      DART_SASS_VERSION: 1.108.2
     steps:
       - name: Install Hugo CLI
         run: |
